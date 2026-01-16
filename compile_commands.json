@@ -1,0 +1,698 @@
+[
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I../include/",
+      "-c",
+      "-o",
+      "obj/ft_atoi.o",
+      "ft_atoi.c"
+    ],
+    "directory": "/home/andcardo/code/common_core/minishell/libft/src",
+    "file": "/home/andcardo/code/common_core/minishell/libft/src/ft_atoi.c",
+    "output": "/home/andcardo/code/common_core/minishell/libft/src/obj/ft_atoi.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I../include/",
+      "-c",
+      "-o",
+      "obj/ft_bzero.o",
+      "ft_bzero.c"
+    ],
+    "directory": "/home/andcardo/code/common_core/minishell/libft/src",
+    "file": "/home/andcardo/code/common_core/minishell/libft/src/ft_bzero.c",
+    "output": "/home/andcardo/code/common_core/minishell/libft/src/obj/ft_bzero.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I../include/",
+      "-c",
+      "-o",
+      "obj/ft_calloc.o",
+      "ft_calloc.c"
+    ],
+    "directory": "/home/andcardo/code/common_core/minishell/libft/src",
+    "file": "/home/andcardo/code/common_core/minishell/libft/src/ft_calloc.c",
+    "output": "/home/andcardo/code/common_core/minishell/libft/src/obj/ft_calloc.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I../include/",
+      "-c",
+      "-o",
+      "obj/ft_isalnum.o",
+      "ft_isalnum.c"
+    ],
+    "directory": "/home/andcardo/code/common_core/minishell/libft/src",
+    "file": "/home/andcardo/code/common_core/minishell/libft/src/ft_isalnum.c",
+    "output": "/home/andcardo/code/common_core/minishell/libft/src/obj/ft_isalnum.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I../include/",
+      "-c",
+      "-o",
+      "obj/ft_isalpha.o",
+      "ft_isalpha.c"
+    ],
+    "directory": "/home/andcardo/code/common_core/minishell/libft/src",
+    "file": "/home/andcardo/code/common_core/minishell/libft/src/ft_isalpha.c",
+    "output": "/home/andcardo/code/common_core/minishell/libft/src/obj/ft_isalpha.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I../include/",
+      "-c",
+      "-o",
+      "obj/ft_isascii.o",
+      "ft_isascii.c"
+    ],
+    "directory": "/home/andcardo/code/common_core/minishell/libft/src",
+    "file": "/home/andcardo/code/common_core/minishell/libft/src/ft_isascii.c",
+    "output": "/home/andcardo/code/common_core/minishell/libft/src/obj/ft_isascii.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I../include/",
+      "-c",
+      "-o",
+      "obj/ft_isdigit.o",
+      "ft_isdigit.c"
+    ],
+    "directory": "/home/andcardo/code/common_core/minishell/libft/src",
+    "file": "/home/andcardo/code/common_core/minishell/libft/src/ft_isdigit.c",
+    "output": "/home/andcardo/code/common_core/minishell/libft/src/obj/ft_isdigit.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I../include/",
+      "-c",
+      "-o",
+      "obj/ft_isprint.o",
+      "ft_isprint.c"
+    ],
+    "directory": "/home/andcardo/code/common_core/minishell/libft/src",
+    "file": "/home/andcardo/code/common_core/minishell/libft/src/ft_isprint.c",
+    "output": "/home/andcardo/code/common_core/minishell/libft/src/obj/ft_isprint.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I../include/",
+      "-c",
+      "-o",
+      "obj/ft_itoa.o",
+      "ft_itoa.c"
+    ],
+    "directory": "/home/andcardo/code/common_core/minishell/libft/src",
+    "file": "/home/andcardo/code/common_core/minishell/libft/src/ft_itoa.c",
+    "output": "/home/andcardo/code/common_core/minishell/libft/src/obj/ft_itoa.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I../include/",
+      "-c",
+      "-o",
+      "obj/ft_memchr.o",
+      "ft_memchr.c"
+    ],
+    "directory": "/home/andcardo/code/common_core/minishell/libft/src",
+    "file": "/home/andcardo/code/common_core/minishell/libft/src/ft_memchr.c",
+    "output": "/home/andcardo/code/common_core/minishell/libft/src/obj/ft_memchr.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I../include/",
+      "-c",
+      "-o",
+      "obj/ft_memcmp.o",
+      "ft_memcmp.c"
+    ],
+    "directory": "/home/andcardo/code/common_core/minishell/libft/src",
+    "file": "/home/andcardo/code/common_core/minishell/libft/src/ft_memcmp.c",
+    "output": "/home/andcardo/code/common_core/minishell/libft/src/obj/ft_memcmp.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I../include/",
+      "-c",
+      "-o",
+      "obj/ft_memcpy.o",
+      "ft_memcpy.c"
+    ],
+    "directory": "/home/andcardo/code/common_core/minishell/libft/src",
+    "file": "/home/andcardo/code/common_core/minishell/libft/src/ft_memcpy.c",
+    "output": "/home/andcardo/code/common_core/minishell/libft/src/obj/ft_memcpy.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I../include/",
+      "-c",
+      "-o",
+      "obj/ft_memmove.o",
+      "ft_memmove.c"
+    ],
+    "directory": "/home/andcardo/code/common_core/minishell/libft/src",
+    "file": "/home/andcardo/code/common_core/minishell/libft/src/ft_memmove.c",
+    "output": "/home/andcardo/code/common_core/minishell/libft/src/obj/ft_memmove.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I../include/",
+      "-c",
+      "-o",
+      "obj/ft_memset.o",
+      "ft_memset.c"
+    ],
+    "directory": "/home/andcardo/code/common_core/minishell/libft/src",
+    "file": "/home/andcardo/code/common_core/minishell/libft/src/ft_memset.c",
+    "output": "/home/andcardo/code/common_core/minishell/libft/src/obj/ft_memset.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I../include/",
+      "-c",
+      "-o",
+      "obj/ft_putchar_fd.o",
+      "ft_putchar_fd.c"
+    ],
+    "directory": "/home/andcardo/code/common_core/minishell/libft/src",
+    "file": "/home/andcardo/code/common_core/minishell/libft/src/ft_putchar_fd.c",
+    "output": "/home/andcardo/code/common_core/minishell/libft/src/obj/ft_putchar_fd.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I../include/",
+      "-c",
+      "-o",
+      "obj/ft_putendl_fd.o",
+      "ft_putendl_fd.c"
+    ],
+    "directory": "/home/andcardo/code/common_core/minishell/libft/src",
+    "file": "/home/andcardo/code/common_core/minishell/libft/src/ft_putendl_fd.c",
+    "output": "/home/andcardo/code/common_core/minishell/libft/src/obj/ft_putendl_fd.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I../include/",
+      "-c",
+      "-o",
+      "obj/ft_putnbr_fd.o",
+      "ft_putnbr_fd.c"
+    ],
+    "directory": "/home/andcardo/code/common_core/minishell/libft/src",
+    "file": "/home/andcardo/code/common_core/minishell/libft/src/ft_putnbr_fd.c",
+    "output": "/home/andcardo/code/common_core/minishell/libft/src/obj/ft_putnbr_fd.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I../include/",
+      "-c",
+      "-o",
+      "obj/ft_putstr_fd.o",
+      "ft_putstr_fd.c"
+    ],
+    "directory": "/home/andcardo/code/common_core/minishell/libft/src",
+    "file": "/home/andcardo/code/common_core/minishell/libft/src/ft_putstr_fd.c",
+    "output": "/home/andcardo/code/common_core/minishell/libft/src/obj/ft_putstr_fd.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I../include/",
+      "-c",
+      "-o",
+      "obj/ft_split.o",
+      "ft_split.c"
+    ],
+    "directory": "/home/andcardo/code/common_core/minishell/libft/src",
+    "file": "/home/andcardo/code/common_core/minishell/libft/src/ft_split.c",
+    "output": "/home/andcardo/code/common_core/minishell/libft/src/obj/ft_split.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I../include/",
+      "-c",
+      "-o",
+      "obj/ft_strchr.o",
+      "ft_strchr.c"
+    ],
+    "directory": "/home/andcardo/code/common_core/minishell/libft/src",
+    "file": "/home/andcardo/code/common_core/minishell/libft/src/ft_strchr.c",
+    "output": "/home/andcardo/code/common_core/minishell/libft/src/obj/ft_strchr.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I../include/",
+      "-c",
+      "-o",
+      "obj/ft_strdup.o",
+      "ft_strdup.c"
+    ],
+    "directory": "/home/andcardo/code/common_core/minishell/libft/src",
+    "file": "/home/andcardo/code/common_core/minishell/libft/src/ft_strdup.c",
+    "output": "/home/andcardo/code/common_core/minishell/libft/src/obj/ft_strdup.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I../include/",
+      "-c",
+      "-o",
+      "obj/ft_striteri.o",
+      "ft_striteri.c"
+    ],
+    "directory": "/home/andcardo/code/common_core/minishell/libft/src",
+    "file": "/home/andcardo/code/common_core/minishell/libft/src/ft_striteri.c",
+    "output": "/home/andcardo/code/common_core/minishell/libft/src/obj/ft_striteri.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I../include/",
+      "-c",
+      "-o",
+      "obj/ft_strjoin.o",
+      "ft_strjoin.c"
+    ],
+    "directory": "/home/andcardo/code/common_core/minishell/libft/src",
+    "file": "/home/andcardo/code/common_core/minishell/libft/src/ft_strjoin.c",
+    "output": "/home/andcardo/code/common_core/minishell/libft/src/obj/ft_strjoin.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I../include/",
+      "-c",
+      "-o",
+      "obj/ft_strlcat.o",
+      "ft_strlcat.c"
+    ],
+    "directory": "/home/andcardo/code/common_core/minishell/libft/src",
+    "file": "/home/andcardo/code/common_core/minishell/libft/src/ft_strlcat.c",
+    "output": "/home/andcardo/code/common_core/minishell/libft/src/obj/ft_strlcat.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I../include/",
+      "-c",
+      "-o",
+      "obj/ft_strlcpy.o",
+      "ft_strlcpy.c"
+    ],
+    "directory": "/home/andcardo/code/common_core/minishell/libft/src",
+    "file": "/home/andcardo/code/common_core/minishell/libft/src/ft_strlcpy.c",
+    "output": "/home/andcardo/code/common_core/minishell/libft/src/obj/ft_strlcpy.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I../include/",
+      "-c",
+      "-o",
+      "obj/ft_strlen.o",
+      "ft_strlen.c"
+    ],
+    "directory": "/home/andcardo/code/common_core/minishell/libft/src",
+    "file": "/home/andcardo/code/common_core/minishell/libft/src/ft_strlen.c",
+    "output": "/home/andcardo/code/common_core/minishell/libft/src/obj/ft_strlen.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I../include/",
+      "-c",
+      "-o",
+      "obj/ft_strmapi.o",
+      "ft_strmapi.c"
+    ],
+    "directory": "/home/andcardo/code/common_core/minishell/libft/src",
+    "file": "/home/andcardo/code/common_core/minishell/libft/src/ft_strmapi.c",
+    "output": "/home/andcardo/code/common_core/minishell/libft/src/obj/ft_strmapi.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I../include/",
+      "-c",
+      "-o",
+      "obj/ft_strcmp.o",
+      "ft_strcmp.c"
+    ],
+    "directory": "/home/andcardo/code/common_core/minishell/libft/src",
+    "file": "/home/andcardo/code/common_core/minishell/libft/src/ft_strcmp.c",
+    "output": "/home/andcardo/code/common_core/minishell/libft/src/obj/ft_strcmp.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I../include/",
+      "-c",
+      "-o",
+      "obj/ft_strncmp.o",
+      "ft_strncmp.c"
+    ],
+    "directory": "/home/andcardo/code/common_core/minishell/libft/src",
+    "file": "/home/andcardo/code/common_core/minishell/libft/src/ft_strncmp.c",
+    "output": "/home/andcardo/code/common_core/minishell/libft/src/obj/ft_strncmp.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I../include/",
+      "-c",
+      "-o",
+      "obj/ft_strnstr.o",
+      "ft_strnstr.c"
+    ],
+    "directory": "/home/andcardo/code/common_core/minishell/libft/src",
+    "file": "/home/andcardo/code/common_core/minishell/libft/src/ft_strnstr.c",
+    "output": "/home/andcardo/code/common_core/minishell/libft/src/obj/ft_strnstr.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I../include/",
+      "-c",
+      "-o",
+      "obj/ft_strrchr.o",
+      "ft_strrchr.c"
+    ],
+    "directory": "/home/andcardo/code/common_core/minishell/libft/src",
+    "file": "/home/andcardo/code/common_core/minishell/libft/src/ft_strrchr.c",
+    "output": "/home/andcardo/code/common_core/minishell/libft/src/obj/ft_strrchr.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I../include/",
+      "-c",
+      "-o",
+      "obj/ft_strtrim.o",
+      "ft_strtrim.c"
+    ],
+    "directory": "/home/andcardo/code/common_core/minishell/libft/src",
+    "file": "/home/andcardo/code/common_core/minishell/libft/src/ft_strtrim.c",
+    "output": "/home/andcardo/code/common_core/minishell/libft/src/obj/ft_strtrim.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I../include/",
+      "-c",
+      "-o",
+      "obj/ft_substr.o",
+      "ft_substr.c"
+    ],
+    "directory": "/home/andcardo/code/common_core/minishell/libft/src",
+    "file": "/home/andcardo/code/common_core/minishell/libft/src/ft_substr.c",
+    "output": "/home/andcardo/code/common_core/minishell/libft/src/obj/ft_substr.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I../include/",
+      "-c",
+      "-o",
+      "obj/ft_tolower.o",
+      "ft_tolower.c"
+    ],
+    "directory": "/home/andcardo/code/common_core/minishell/libft/src",
+    "file": "/home/andcardo/code/common_core/minishell/libft/src/ft_tolower.c",
+    "output": "/home/andcardo/code/common_core/minishell/libft/src/obj/ft_tolower.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I../include/",
+      "-c",
+      "-o",
+      "obj/ft_toupper.o",
+      "ft_toupper.c"
+    ],
+    "directory": "/home/andcardo/code/common_core/minishell/libft/src",
+    "file": "/home/andcardo/code/common_core/minishell/libft/src/ft_toupper.c",
+    "output": "/home/andcardo/code/common_core/minishell/libft/src/obj/ft_toupper.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I../include/",
+      "-c",
+      "-o",
+      "obj/get_next_line.o",
+      "get_next_line.c"
+    ],
+    "directory": "/home/andcardo/code/common_core/minishell/libft/src",
+    "file": "/home/andcardo/code/common_core/minishell/libft/src/get_next_line.c",
+    "output": "/home/andcardo/code/common_core/minishell/libft/src/obj/get_next_line.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I../include/",
+      "-c",
+      "-o",
+      "obj/free_2d_array.o",
+      "free_2d_array.c"
+    ],
+    "directory": "/home/andcardo/code/common_core/minishell/libft/src",
+    "file": "/home/andcardo/code/common_core/minishell/libft/src/free_2d_array.c",
+    "output": "/home/andcardo/code/common_core/minishell/libft/src/obj/free_2d_array.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I../include/",
+      "-c",
+      "-o",
+      "obj/ft_printf.o",
+      "ft_printf.c"
+    ],
+    "directory": "/home/andcardo/code/common_core/minishell/libft/src",
+    "file": "/home/andcardo/code/common_core/minishell/libft/src/ft_printf.c",
+    "output": "/home/andcardo/code/common_core/minishell/libft/src/obj/ft_printf.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I../include/",
+      "-c",
+      "-o",
+      "obj/ft_printf_utils.o",
+      "ft_printf_utils.c"
+    ],
+    "directory": "/home/andcardo/code/common_core/minishell/libft/src",
+    "file": "/home/andcardo/code/common_core/minishell/libft/src/ft_printf_utils.c",
+    "output": "/home/andcardo/code/common_core/minishell/libft/src/obj/ft_printf_utils.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-g",
+      "-Iinclude",
+      "-Ilibft/src",
+      "-c",
+      "-o",
+      "obj/main.o",
+      "src/parsing/main.c"
+    ],
+    "directory": "/home/andcardo/code/common_core/minishell",
+    "file": "/home/andcardo/code/common_core/minishell/src/parsing/main.c",
+    "output": "/home/andcardo/code/common_core/minishell/obj/main.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-g",
+      "-Iinclude",
+      "-Ilibft/src",
+      "-c",
+      "-o",
+      "obj/lexer_init.o",
+      "src/parsing/lexer_init.c"
+    ],
+    "directory": "/home/andcardo/code/common_core/minishell",
+    "file": "/home/andcardo/code/common_core/minishell/src/parsing/lexer_init.c",
+    "output": "/home/andcardo/code/common_core/minishell/obj/lexer_init.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-g",
+      "-Iinclude",
+      "-Ilibft/src",
+      "-c",
+      "-o",
+      "obj/data_init.o",
+      "src/parsing/data_init.c"
+    ],
+    "directory": "/home/andcardo/code/common_core/minishell",
+    "file": "/home/andcardo/code/common_core/minishell/src/parsing/data_init.c",
+    "output": "/home/andcardo/code/common_core/minishell/obj/data_init.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-g",
+      "-Iinclude",
+      "-Ilibft/src",
+      "-c",
+      "-o",
+      "obj/operational_loop_init.o",
+      "src/parsing/operational_loop_init.c"
+    ],
+    "directory": "/home/andcardo/code/common_core/minishell",
+    "file": "/home/andcardo/code/common_core/minishell/src/parsing/operational_loop_init.c",
+    "output": "/home/andcardo/code/common_core/minishell/obj/operational_loop_init.o"
+  }
+]

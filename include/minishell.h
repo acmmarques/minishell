@@ -10,6 +10,7 @@
 # include <stdio.h>
 # include <readline/readline.h>
 # include <readline/history.h>
+# include <limits.h>
 
 
 /*  DEFINES  */
@@ -103,6 +104,12 @@ void print_tokens(t_token *head);
 char *ft_strjoin_with_newline(char *s1, char *s2);
 char *read_complete_line();
 int has_unclosed_quotes(char *str);
+
+/* execution */
+int	ft_cd(t_data *shell, char *args);
+char	*get_env_value(t_env *head, char *env_var);
+int	ft_pwd(void);
+int ft_exit(t_data *data, char **args);
 
 
 
